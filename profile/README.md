@@ -20,10 +20,10 @@ Our primary focus.
 
 - Embedded C firmware development
 - Microcontroller-based product development
-- Peripheral and communication interfaces
-- Data acquisition and signal-processing concepts
+- Peripheral and communication interface integration
+- Data acquisition and digital signal processing
 - Hardware–firmware integration
-- Debugging, validation and test-oriented development
+- Firmware debugging, validation and testing
 
 </td>
 <td width="42%" valign="top">
@@ -31,15 +31,15 @@ Our primary focus.
 ### 02 · Industrial Automation
 
 - PLC and HMI programming
-- Industrial control and integration
+- Industrial control and system integration
 - Robot–PLC integration
 - Automation troubleshooting
 
 ### 03 · Engineering Consultancy
 
-- Embedded and electronics problem-solving
+- Embedded systems and electronics problem-solving
 - Design reviews and technical guidance
-- System integration support
+- Hardware–firmware integration support
 - Engineering documentation
 
 </td>
@@ -48,16 +48,25 @@ Our primary focus.
 
 ---
 
-## Engineering technology
+## Engineering technologies & capabilities
 
-**Embedded & firmware**  
-\`Embedded C\` · \`Microcontrollers\` · \`Firmware Architecture\` · \`UART\` · \`SPI\` · \`I²C\`
+**Embedded firmware & microcontrollers**  
+`Embedded C` · `Microcontrollers` · `Firmware Architecture` · `UART` · `SPI` · `I²C` · `Peripheral Drivers`
 
-**Electronics & signal systems**  
-\`ADC\` · \`Data Acquisition\` · \`Digital Signal Processing\` · \`Hardware Interfaces\`
+**High-speed data acquisition & signal processing**  
+`Parallel ADC Interfacing` · `High-Speed Data Acquisition` · `FIFO-Based Data Buffering` · `Digital Filtering` · `FFT` · `Signal Processing`
 
-**Automation & integration**  
-\`PLC\` · \`HMI\` · \`Industrial Robotics\` · \`System Integration\`
+**Display, graphics & GUI development**  
+`GLCD Interfacing` · `emWin` · `SEGGER AppWizard` · `GUI Design` · `Touchscreen Integration` · `Display Control`
+
+**Storage & file-system management**  
+`SD Card Interface` · `FatFs` · `File Manager Development` · `Configuration Storage`
+
+**Hardware interfaces & I/O expansion**  
+`GPIO Expansion` · `I²C I/O Expanders` · `Digital Input/Output` · `Hardware–Firmware Integration`
+
+**Automation & system integration**  
+`PLC` · `HMI` · `Industrial Robotics` · `Robot–PLC Communication` · `System Integration`
 
 ---
 
